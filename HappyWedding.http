@@ -1,0 +1,6 @@
+@HappyWedding_HostAddress = http://localhost:5182
+
+GET {{HappyWedding_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
